@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1x Bet - Ethiodeploy</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #101820;
+      color: white;
+    }
+    header {
+      background: #087c43;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 { margin: 0; }
+    nav {
+      background: #17232c;
+      padding: 14px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 10px;
+      text-decoration: none;
+    }
+    .container {
+      max-width: 850px;
+      margin: 25px auto;
+      padding: 15px;
+    }
+    .panel {
+      background: #1c2b35;
+      padding: 20px;
+      margin-bottom: 18px;
+      border-radius: 10px;
+    }
+    .match {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 1px solid #40505a;
+      padding: 14px 0;
+    }
+    button {
+      background: #09a65a;
+      color: white;
+      border: 0;
+      border-radius: 6px;
+      padding: 12px;
+      cursor: pointer;
+    }
+    input {
+      padding: 12px;
+      margin: 7px 0;
+      width: 100%;
+      border-radius: 5px;
+      border: 0;
+    }
+    .notice { color: #ffc75e; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>1X BET</h1>
+  <p>Welcome to Ethiodeploy</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#matches">Matches</a>
+  <a href="#account">Account</a>
+</nav>
+
+<div class="container" id="home">
+
+  <section class="panel">
+    <h2>Welcome to 1x Bet</h2>
+    <p>Your sports entertainment platform.</p>
+    <p class="notice">Demo version – no real-money betting.</p>
+  </section>
+
+  <section class="panel" id="matches">
+    <h2>Featured Matches</h2>
+
+    <div class="match">
+      <span>Arsenal vs Chelsea</span>
+      <button onclick="selectMatch('Arsenal vs Chelsea')">
+        View demo
+      </button>
+    </div>
+
+    <div class="match">
+      <span>Real Madrid vs Barcelona</span>
+      <button onclick="selectMatch('Real Madrid vs Barcelona')">
+        View demo
+      </button>
+    </div>
+
+    <div class="match">
+      <span>Manchester City vs Liverpool</span>
+      <button onclick="selectMatch('Manchester City vs Liverpool')">
+        View demo
+      </button>
+    </div>
+
+    <p id="selection">No match selected.</p>
+  </section>
+
+  <section class="panel" id="account">
+    <h2>Create Demo Account</h2>
+    <input type="text" placeholder="Username">
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Password">
+    <button onclick="alert('Demo only. Account not created.')">
+      Register Demo
+    </button>
+  </section>
+
+</div>
+
+<script>
+function selectMatch(match) {
+  document.getElementById("selection").textContent =
+    "Selected: " + match + " (Demo only)";
+}
+</script>
+
+</body>
+</html>
